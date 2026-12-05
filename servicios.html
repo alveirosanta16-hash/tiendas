@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Servicios | Centro de Mercado</title>
+    <link rel="stylesheet" href="servicios.css">
+</head>
+<body>
+
+<header>
+    <div class="logo">🛒 Centro de Mercado</div>
+    <nav>
+        <a href="index.html">Inicio</a>
+        <a href="locales.html">Locales</a>
+        <a href="servicios.html">Servicios</a>
+    </nav>
+</header>
+
+<section class="titulo">
+    <h1>Nuestros Servicios</h1>
+    <p>Trabajamos para ofrecerte una mejor experiencia.</p>
+</section>
+
+<section class="servicios">
+
+    <div class="servicio">
+        <span>🚗</span>
+        <h2>Parqueadero</h2>
+        <p>Espacios para facilitar el acceso de nuestros visitantes.</p>
+    </div>
+
+    <div class="servicio">
+        <span>🧹</span>
+        <h2>Aseo y limpieza</h2>
+        <p>Espacios limpios y adecuados para todos.</p>
+    </div>
+
+    <div class="servicio">
+        <span>🔒</span>
+        <h2>Seguridad</h2>
+        <p>Protección y tranquilidad para comerciantes y visitantes.</p>
+    </div>
+
+    <div class="servicio">
+        <span>♿</span>
+        <h2>Accesibilidad</h2>
+        <p>Espacios pensados para facilitar la movilidad.</p>
+    </div>
+
+    <div class="servicio">
+        <span>📍</span>
+        <h2>Información</h2>
+        <p>Orientación para encontrar los locales y productos.</p>
+    </div>
+
+    <div class="servicio">
+        <span>🤝</span>
+        <h2>Atención al cliente</h2>
+        <p>Atención y acompañamiento a nuestros visitantes.</p>
+    </div>
+
+</section>
+
+<section class="contacto">
+    <h2>¿Necesitas más información?</h2>
+    <p>Estamos para atenderte y resolver tus inquietudes.</p>
+    <a href="mailto:contacto@centromercado.com">Contáctanos</a>
+</section>
+
+<footer>
+    <p>© 2026 Centro de Mercado | Todos los derechos reservados</p>
+</footer>
+
+</body>
+</html>
+
+Estilos — servicios.css
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, sans-serif;
+    background: #FFF9F0;
+    color: #17324D;
+}
+
+header {
+    background: #17324D;
+    color: white;
+    padding: 20px 8%;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    flex-wrap: wrap;
+}
+
+.logo {
+    font-size: 23px;
+    font-weight: bold;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 25px;
+    font-weight: bold;
+}
+
+nav a:hover {
+    color: #F0AE24;
+}
+
+.titulo {
+    background: #F15A38;
+    color: white;
+    text-align: center;
+    padding: 70px 20px;
+}
+
+.titulo h1 {
+    font-size: 42px;
+    margin-bottom: 15px;
+}
+
+.titulo p {
+    font-size: 18px;
+}
+
+.servicios {
+    max-width: 1100px;
+    margin: 55px auto;
+    padding: 0 20px;
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 25px;
+}
+
+.servicio {
+    background: white;
+    padding: 35px 25px;
+    text-align: center;
+    border-radius: 15px;
+    box-shadow: 0 5px 20px #00000012;
+    border-bottom: 5px solid #159B75;
+    transition: .3s;
+}
+
+.servicio:hover {
+    transform: translateY(-8px);
+    border-bottom-color: #F0AE24;
+}
+
+.servicio span {
+    font-size: 45px;
+}
+
+.servicio h2 {
+    color: #159B75;
+    margin: 18px 0;
+}
+
+.servicio p {
+    line-height: 1.7;
+}
+
+.contacto {
+    background: #F0AE24;
+    text-align: center;
+    padding: 50px 20px;
+}
+
+.contacto h2 {
+    margin-bottom: 15px;
+}
+
+.contacto p {
+    margin-bottom: 25px;
+}
+
+.contacto a {
+    display: inline-block;
+    background: #17324D;
+    color: white;
+    text-decoration: none;
+    padding: 14px 30px;
+    border-radius: 8px;
+    font-weight: bold;
+}
+
+.contacto a:hover {
+    background: #159B75;
+}
+
+footer {
+    background: #17324D;
+    color: white;
+    text-align: center;
+    padding: 22px;
+}
+
+@media(max-width: 768px) {
+    header {
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    nav a {
+        margin: 0 7px;
+    }
+
+    .servicios {
+        grid-template-columns: 1fr;
+    }
+}
